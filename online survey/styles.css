@@ -1,0 +1,50 @@
+body {
+    background-image:url("https://media.gettyimages.com/id/2159719292/video/4k-social-media-comments-background-loopable.jpg?s=640x640&k=20&c=mVGZkxloJ1-66ZLM34Pv_5GT-Rzn8kSe_haNeLnB-Pk=");
+    font-family: Arial, sans-serif;
+    background-color: #f366baf9;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgb(241, 243, 242);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+.question {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #141313;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #3d0437;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #64145f;
+}
